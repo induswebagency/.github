@@ -32,6 +32,15 @@ Live product sites below returned HTTP 200 on 20 Nov 2026 (America/New_York). So
 | [Sawa](https://github.com/mafzalkalwardev/sawa) | Bilingual (English and Arabic) demo of reserved seats on a shared commute van for Sharjah–Dubai, Ajman–Dubai, and Dubai–Abu Dhabi. Fares and payments are demo-only; the project is not a licence to carry passengers. | [sawa.induswebagency.com](https://sawa.induswebagency.com) |
 | [Voxyrn](https://github.com/mafzalkalwardev/voxyrn) | Self-hosted AI auto dialer and carrier CRM for outbound Google Voice campaigns, with a Rust audio engine, voicemail detection, call recording, leads, and local speech. | [voxyrn.induswebagency.com](https://voxyrn.induswebagency.com) |
 
+## Open-source tools
+
+These repositories have no hosted product site. The only public link is the GitHub repository.
+
+| Project | What it is | Source |
+|:--|:--|:--|
+| [PTCL Dialer](https://github.com/mafzalkalwardev/ptcl-dialer) | A Windows dialer that calls Pakistani numbers through the PTCL landline on the modem phone jack. | [github.com/mafzalkalwardev/ptcl-dialer](https://github.com/mafzalkalwardev/ptcl-dialer) |
+
+
 ## Clients
 
 Work with Indus Transports, Alpha Road Logistics, Al Qibla Air Services, Guillermo Tays IT, and KB Transports.
