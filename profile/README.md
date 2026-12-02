@@ -36,6 +36,14 @@ Live product sites below returned HTTP 200 on 20 Nov 2026 (America/New_York). So
 
 Work with Indus Transports, Alpha Road Logistics, Al Qibla Air Services, Guillermo Tays IT, and KB Transports.
 
+## Open-source tools
+
+These repositories have no hosted product site. The only public link is the GitHub repository.
+
+| Project | What it is | Source |
+|:--|:--|:--|
+| [Agent Line](https://github.com/mafzalkalwardev/agent-line) | A local calling desk for a Pakistani ecommerce brand, with Asterisk, a browser phone, and a 10-SIM GSM gateway on the office LAN. | [github.com/mafzalkalwardev/agent-line](https://github.com/mafzalkalwardev/agent-line) |
+
 ## Tech stack
 
 **Rust & Python**, TypeScript, JavaScript, and Go.
